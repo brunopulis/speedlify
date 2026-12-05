@@ -1,0 +1,306 @@
+{
+  "url": "https://brunopulis.com/",
+  "name": "Bruno Pulis",
+  "group": "pessoal",
+  "groupName": "Bruno Pulis",
+  "timestamp": 1796472487001,
+  "date": "2026-12-05T12:08:07.001Z",
+  "runId": "2026-12-05T12-08-00-949Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43686,
+  "error": null,
+  "variance": {
+    "min": 89,
+    "max": 100,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://brunopulis.com/",
+    "finalUrl": "https://brunopulis.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 909,
+      "lcp": 909,
+      "si": 909,
+      "tbt": 0,
+      "tti": 909,
+      "cls": 0,
+      "ttfb": 609,
+      "maxPotentialFid": 26,
+      "serverResponseTime": 3,
+      "networkRtt": 0,
+      "networkServerLatency": 8.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.3,
+      "elementRenderDelay": 111.4
+    },
+    "weight": {
+      "total": 35113,
+      "requests": 23,
+      "mainDocument": 9888,
+      "byType": {
+        "total": {
+          "bytes": 35113,
+          "requests": 23
+        },
+        "stylesheet": {
+          "bytes": 21468,
+          "requests": 17
+        },
+        "document": {
+          "bytes": 9888,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 2128,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 981,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 648,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 17,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 300,
+      "byGroup": {
+        "other": 188.4,
+        "styleLayout": 54.2,
+        "parseHTML": 20.1,
+        "paintCompositeRender": 17.4,
+        "scriptEvaluation": 17.1,
+        "scriptParseCompile": 2.8
+      },
+      "bootupMs": 16.4,
+      "longTasks": 1,
+      "longestTaskMs": 58
+    },
+    "dom": {
+      "elements": 405,
+      "depth": 11,
+      "maxChildren": 30
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 17,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 14
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2525.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T12:08:25.281Z",
+      "runtimeMs": 6280.9
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "elementRenderDelay": 314.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::9b854-1796472528724-2305e1b6b70f"
+    },
+    "violations": 3,
+    "passes": 692,
+    "incomplete": 3,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(2) > a[href$=\"xn--sr8hvo.ws/\"]",
+            "snippet": "<a href=\"https://xn--sr8hvo.ws/\">IndieWeb Webring</a>"
+          },
+          {
+            "selector": "a[href$=\"previous\"]",
+            "snippet": "<a href=\"https://xn--sr8hvo.ws/previous\">Site anterior</a>"
+          },
+          {
+            "selector": "li:nth-child(2) > a[href$=\"next\"]",
+            "snippet": "<a href=\"https://xn--sr8hvo.ws/next\">Próximo site</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fe00b6e4645b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14014",
+          "etag": "W/\"aa6ac8db55e29fe6c12b323ebea023ec\"",
+          "last-modified": "Sat, 05 Dec 2026 08:14:36 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fe00b6e4645b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14022",
+          "etag": "W/\"aa6ac8db55e29fe6c12b323ebea023ec\"",
+          "last-modified": "Sat, 05 Dec 2026 08:14:36 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fe00b6e4645b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14028",
+          "etag": "W/\"aa6ac8db55e29fe6c12b323ebea023ec\"",
+          "last-modified": "Sat, 05 Dec 2026 08:14:36 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fe00b6e4645b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14035",
+          "etag": "W/\"aa6ac8db55e29fe6c12b323ebea023ec\"",
+          "last-modified": "Sat, 05 Dec 2026 08:14:36 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fe00b6e4645b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"aa6ac8db55e29fe6c12b323ebea023ec\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
