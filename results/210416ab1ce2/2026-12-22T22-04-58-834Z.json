@@ -1,0 +1,277 @@
+{
+  "url": "https://brunopulis.com/",
+  "name": "Bruno Pulis",
+  "group": "pessoal",
+  "groupName": "Bruno Pulis",
+  "timestamp": 1797977098834,
+  "date": "2026-12-22T22:04:58.834Z",
+  "runId": "2026-12-22T22-04-58-301Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 42749,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 100,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://brunopulis.com/",
+    "finalUrl": "https://brunopulis.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 928,
+      "lcp": 928,
+      "si": 928,
+      "tbt": 0,
+      "tti": 928,
+      "cls": 0,
+      "ttfb": 628,
+      "maxPotentialFid": 29,
+      "serverResponseTime": 18,
+      "networkRtt": 0,
+      "networkServerLatency": 27.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 19.9,
+      "elementRenderDelay": 112.7
+    },
+    "weight": {
+      "total": 44834,
+      "requests": 30,
+      "mainDocument": 10736,
+      "byType": {
+        "total": {
+          "bytes": 44834,
+          "requests": 26
+        },
+        "stylesheet": {
+          "bytes": 23879,
+          "requests": 18
+        },
+        "document": {
+          "bytes": 10736,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 7735,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 2137,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 347,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 18,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 493.3,
+      "byGroup": {
+        "other": 240.8,
+        "styleLayout": 131.1,
+        "scriptEvaluation": 59.5,
+        "paintCompositeRender": 36.4,
+        "parseHTML": 22.6,
+        "scriptParseCompile": 3
+      },
+      "bootupMs": 57.4,
+      "longTasks": 1,
+      "longestTaskMs": 55
+    },
+    "dom": {
+      "elements": 611,
+      "depth": 11,
+      "maxChildren": 201
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2222,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 18,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 27,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3941.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T22:05:14.661Z",
+      "runtimeMs": 6594.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.5,
+    "elementRenderDelay": 371.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::2sd4m-1797977139634-f555073b575c"
+    },
+    "violations": 0,
+    "passes": 663,
+    "incomplete": 38,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "160349",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Mon, 21 Dec 2026 01:32:31 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "160356",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Mon, 21 Dec 2026 01:32:31 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "160363",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Mon, 21 Dec 2026 01:32:31 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "160370",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Mon, 21 Dec 2026 01:32:31 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
