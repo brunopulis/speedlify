@@ -1,0 +1,262 @@
+{
+  "url": "https://brunopulis.com/",
+  "name": "Bruno Pulis",
+  "group": "pessoal",
+  "groupName": "Bruno Pulis",
+  "timestamp": 1798067267060,
+  "date": "2026-12-23T23:07:47.060Z",
+  "runId": "2026-12-23T23-07-38-447Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43119,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 100,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://brunopulis.com/",
+    "finalUrl": "https://brunopulis.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 916,
+      "lcp": 916,
+      "si": 916,
+      "tbt": 0,
+      "tti": 916,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 48,
+      "serverResponseTime": 11,
+      "networkRtt": 0,
+      "networkServerLatency": 16.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 12.5,
+      "elementRenderDelay": 148.6
+    },
+    "weight": {
+      "total": 44658,
+      "requests": 30,
+      "mainDocument": 10115,
+      "byType": {
+        "total": {
+          "bytes": 44658,
+          "requests": 26
+        },
+        "stylesheet": {
+          "bytes": 24217,
+          "requests": 18
+        },
+        "document": {
+          "bytes": 10115,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 7643,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 2336,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 347,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 18,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 513.1,
+      "byGroup": {
+        "other": 301.5,
+        "styleLayout": 119.2,
+        "scriptEvaluation": 36.1,
+        "paintCompositeRender": 29.5,
+        "parseHTML": 17.8,
+        "garbageCollection": 6.5,
+        "scriptParseCompile": 2.6
+      },
+      "bootupMs": 35.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 611,
+      "depth": 11,
+      "maxChildren": 201
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2222,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 18,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 27,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3483,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-23T23:08:04.164Z",
+      "runtimeMs": 6581.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "pdx1::4pz47-1798067308088-4ef010531a4d"
+    },
+    "violations": 0,
+    "passes": 663,
+    "incomplete": 38,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "40201",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Wed, 23 Dec 2026 11:57:47 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "40209",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Wed, 23 Dec 2026 11:57:47 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "40216",
+          "etag": "W/\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "last-modified": "Wed, 23 Dec 2026 11:57:47 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "a069b61a8d3e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"05bad12ed2d19618af54b7b7984d25ba\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
