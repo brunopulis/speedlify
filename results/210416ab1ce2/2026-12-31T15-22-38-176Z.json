@@ -1,0 +1,300 @@
+{
+  "url": "https://brunopulis.com/",
+  "name": "Bruno Pulis",
+  "group": "pessoal",
+  "groupName": "Bruno Pulis",
+  "timestamp": 1798730558176,
+  "date": "2026-12-31T15:22:38.176Z",
+  "runId": "2026-12-31T15-22-37-132Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 41838,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://brunopulis.com/",
+    "finalUrl": "https://brunopulis.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 927,
+      "lcp": 927,
+      "si": 927,
+      "tbt": 0,
+      "tti": 927,
+      "cls": 0,
+      "ttfb": 627,
+      "maxPotentialFid": 21,
+      "serverResponseTime": 20,
+      "networkRtt": 0.1,
+      "networkServerLatency": 26.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 22.1,
+      "elementRenderDelay": 104.7
+    },
+    "weight": {
+      "total": 25765,
+      "requests": 6,
+      "mainDocument": 8433,
+      "byType": {
+        "total": {
+          "bytes": 25765,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 9037,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 8433,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 5608,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 2687,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4798,
+          "requests": 1
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 4798,
+      "mainThreadMs": 4.4,
+      "top": [
+        {
+          "entity": "umami.is",
+          "bytes": 4798,
+          "mainThreadMs": 4.4,
+          "byType": {
+            "script": 4798
+          },
+          "typedBytes": 4798
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 258.5,
+      "byGroup": {
+        "other": 147.7,
+        "styleLayout": 36.4,
+        "scriptEvaluation": 32.5,
+        "parseHTML": 24,
+        "paintCompositeRender": 13.9,
+        "scriptParseCompile": 4
+      },
+      "bootupMs": 12.6,
+      "longTasks": 1,
+      "longestTaskMs": 51
+    },
+    "dom": {
+      "elements": 299,
+      "depth": 12,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 17,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 17
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2528,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T15:22:53.794Z",
+      "runtimeMs": 6281.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 256.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::2q892-1798730596604-86c37b6b729a"
+    },
+    "violations": 0,
+    "passes": 604,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2b9e56deb20d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "77126",
+          "etag": "W/\"64d46247528671418ca2adcaa96d6356\"",
+          "last-modified": "Wed, 30 Dec 2026 17:57:13 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "2b9e56deb20d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "77133",
+          "etag": "W/\"64d46247528671418ca2adcaa96d6356\"",
+          "last-modified": "Wed, 30 Dec 2026 17:57:13 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "2b9e56deb20d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "77140",
+          "etag": "W/\"64d46247528671418ca2adcaa96d6356\"",
+          "last-modified": "Wed, 30 Dec 2026 17:57:13 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "2b9e56deb20d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "77146",
+          "etag": "W/\"64d46247528671418ca2adcaa96d6356\"",
+          "last-modified": "Wed, 30 Dec 2026 17:57:13 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "2b9e56deb20d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"64d46247528671418ca2adcaa96d6356\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
